@@ -1,0 +1,10 @@
+# secrets
+.env
+# dependencies / builds
+node_modules/
+__pycache__/
+venv/
+.venv/
+dist/
+build/
+.DS_Store
