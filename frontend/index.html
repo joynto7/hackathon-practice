@@ -1,1 +1,11 @@
-<form id="intake"><textarea name="message"></textarea><button>Submit</button></form>
+<form id="intake">
+  <textarea name="message"></textarea>
+  <p id="error" hidden>Please enter a message</p>
+  <button>Submit</button>
+</form>
+<script>
+document.getElementById('intake').addEventListener('submit', e => {
+  const msg = e.target.message.value.trim();
+  if (!msg) { e.preventDefault(); document.getElementById('error').hidden = false; }
+});
+</script>
