@@ -11,7 +11,7 @@ def count_by_urgency(requests):
     counts = {}
     for r in requests:
         # BUG: crashes (KeyError) the first time a new urgency level is seen
-        counts[r["urgency"]] += 1
+        counts[r["urgency"]] = counts.get(r["urgency"], 0) + 1
     return counts
 
 
